@@ -1,0 +1,220 @@
+/* Universal EDA Application - Custom Styles */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Root variables */
+:root {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+    --accent-color: #f093fb;
+    --success-color: #43e97b;
+    --warning-color: #fee140;
+    --error-color: #f5576c;
+    --text-primary: #ffffff;
+    --text-secondary: #b0b0b0;
+    --bg-primary: #0e1117;
+    --bg-secondary: #1a1a2e;
+    --bg-card: #262730;
+    --border-radius: 12px;
+    --transition: all 0.3s ease;
+}
+
+/* Global styles */
+.stApp {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Header styles */
+h1, h2, h3 {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Sidebar enhancements */
+.css-1d391kg {
+    background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+}
+
+/* Card-like containers */
+.stMetric {
+    background: var(--bg-card);
+    border-radius: var(--border-radius);
+    padding: 1rem;
+    border: 1px solid rgba(102, 126, 234, 0.2);
+    transition: var(--transition);
+}
+
+.stMetric:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 20px rgba(102, 126, 234, 0.2);
+}
+
+/* Button styles */
+.stButton > button {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Download button */
+.stDownloadButton > button {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    color: #0e1117;
+    font-weight: 600;
+}
+
+.stDownloadButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(67, 233, 123, 0.4);
+}
+
+/* File uploader */
+.stFileUploader {
+    border: 2px dashed var(--primary-color);
+    border-radius: var(--border-radius);
+    padding: 1rem;
+    transition: var(--transition);
+}
+
+.stFileUploader:hover {
+    border-color: var(--accent-color);
+    background: rgba(102, 126, 234, 0.05);
+}
+
+/* Select boxes */
+.stSelectbox > div > div {
+    background: var(--bg-card);
+    border-radius: 8px;
+}
+
+/* Dataframe styling */
+.stDataFrame {
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+/* Expander */
+.streamlit-expanderHeader {
+    background: var(--bg-card);
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: var(--bg-card);
+    border-radius: 8px 8px 0 0;
+    padding: 0.5rem 1rem;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+/* Success/Warning/Error messages */
+.stSuccess {
+    background: linear-gradient(135deg, rgba(67, 233, 123, 0.1), rgba(56, 249, 215, 0.1));
+    border-left: 4px solid var(--success-color);
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+}
+
+.stWarning {
+    background: linear-gradient(135deg, rgba(254, 225, 64, 0.1), rgba(250, 112, 154, 0.1));
+    border-left: 4px solid var(--warning-color);
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+}
+
+.stError {
+    background: linear-gradient(135deg, rgba(245, 87, 108, 0.1), rgba(240, 147, 251, 0.1));
+    border-left: 4px solid var(--error-color);
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+}
+
+/* Plotly chart container */
+.js-plotly-plot {
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+/* Divider */
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+    margin: 2rem 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary-color);
+}
+
+/* Animation for loading */
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.loading {
+    animation: pulse 1.5s infinite;
+}
+
+/* Metric values */
+[data-testid="stMetricValue"] {
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Multiselect tags */
+.stMultiSelect [data-baseweb="tag"] {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 6px;
+}
+
+/* Slider */
+.stSlider [data-baseweb="slider"] {
+    background: var(--primary-color);
+}
+
+/* Checkbox */
+.stCheckbox [data-testid="stCheckbox"] > label > div:first-child {
+    border-color: var(--primary-color);
+}
+
+.stCheckbox [data-testid="stCheckbox"] > label > div:first-child[data-checked="true"] {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
